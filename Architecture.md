@@ -9,7 +9,7 @@
                      +------+----+
                             |
                             |
-                            |Real-Time Messaging API
+                            |Real+Time Messaging API
                             |Web Sockets
                             |OAuth2
                             |
@@ -31,11 +31,11 @@
                        XX       XX   +------------+
                        X XXXXXXX X+--+UXXXXXX.json|
                        X         X   +------------+
-                       X   1GB   X
-                       X         X
-                         XXXXXXX
+                       X   1GB   X   +------------+
+                       X         X+--+.env        |
+                         XXXXXXX     +------------+
 
-                       App Service
+                       App Ser^ice
                        Persistent
                        Storage
 ```
