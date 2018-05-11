@@ -1,5 +1,4 @@
-```
-              Unsaved               
+```           
                         +------+
                         | User |
                         +---+--+
@@ -34,10 +33,11 @@
                        X         X   +------------+
                        X   1GB   X
                        X         X
-                       X         X
                          XXXXXXX
 
                        App Service
                        Persistent
                        Storage
 ```
+
+http://asciiflow.com/
